@@ -1,0 +1,1 @@
+The [Sinai app](https://play.google.com/store/apps/details?id=michael.elgavi.okerharim) collects no data. That's it.
